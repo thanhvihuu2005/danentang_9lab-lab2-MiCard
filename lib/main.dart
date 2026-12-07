@@ -1,0 +1,19 @@
+﻿import 'package:flutter/material.dart';
+import 'package:labs/common/app_colors.dart';
+import 'package:labs/pages/Lab2.dart';
+
+void main() => runApp(const MyApp());
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Lab 2 - MiCard',
+      theme: appTheme,
+      home: const Lab2(),
+    );
+  }
+}
